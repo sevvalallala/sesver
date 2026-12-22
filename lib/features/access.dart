@@ -33,7 +33,7 @@ class _RootState extends State<Root> {
               children: [
                 const Logo(104),
                 gap(),
-                title('SesVer', 42, purple),
+                title(appName, 42, purple),
                 gap(),
                 const Text('Her sesin kendi zamanı var.'),
               ],
@@ -50,7 +50,7 @@ class _RootState extends State<Root> {
               children: [
                 const Logo(),
                 const SizedBox(width: 8),
-                Expanded(child: title('SesVer', 22, purple)),
+                Expanded(child: title(appName, 22, purple)),
                 TextButton(onPressed: s.welcome, child: const Text('Atla')),
               ],
             ),
@@ -148,7 +148,7 @@ class _AccessState extends State<Access> {
           gap(22),
           const Center(child: Logo(84)),
           gap(),
-          Center(child: title('SesVer', 36, purple)),
+          Center(child: title(appName, 36, purple)),
           const Center(child: Text('Her sesin kendi zamanı var.')),
           gap(32),
           panel([
@@ -350,7 +350,7 @@ class Profile extends StatelessWidget {
       ]),
       ...preferences(s),
       panel([
-        title('SesVer hakkında', 19),
+        title('$appName hakkında', 19),
         gap(),
         const Text(
           'Sürüm 1.0.0\nKonuşma pratiği ve günlük iletişim desteği sunar. Tanı veya tedavi amacı taşımaz.',

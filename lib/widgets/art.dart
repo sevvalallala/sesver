@@ -5,7 +5,7 @@ class Logo extends StatelessWidget {
   const Logo([this.size = 48, Key? key]) : super(key: key);
   @override
   Widget build(BuildContext context) => Semantics(
-    label: 'SesVer logosu',
+    label: '$appName logosu',
     child: CustomPaint(size: Size.square(size), painter: Wave()),
   );
 }

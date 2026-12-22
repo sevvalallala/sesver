@@ -5,13 +5,13 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 import 'package:provider/provider.dart';
-import 'package:sesver/main.dart';
+import 'package:talksy/main.dart';
 
 void main() {
   late Directory dir;
   late Box box;
   setUp(() async {
-    dir = await Directory.systemTemp.createTemp('sesver_test');
+    dir = await Directory.systemTemp.createTemp('talksy_test');
     Hive.init(dir.path);
     box = await Hive.openBox('memory', bytes: Uint8List(0));
   });
@@ -84,15 +84,17 @@ void main() {
       addTearDown(t.view.resetDevicePixelRatio);
       final s = Store(box);
       await t.pumpWidget(
-        ChangeNotifierProvider.value(value: s, child: const SesVer()),
+        ChangeNotifierProvider.value(value: s, child: const Talksy()),
       );
       await t.pump(const Duration(seconds: 2));
       await t.pumpAndSettle();
+      expect(find.text('Talksy'), findsOneWidget);
       expect(find.text('Kendi hızında ilerle'), findsOneWidget);
       await t.tap(find.text('Atla'));
       await t.pumpAndSettle();
       await t.tap(find.text('Misafir Olarak Devam Et'));
       await t.pumpAndSettle();
+      expect(find.text('Talksy'), findsOneWidget);
       expect(find.text('Bugünkü Çalışmam'), findsOneWidget);
       for (final i in [1, 2, 3, 4, 0]) {
         await t.tap(find.text(tabs[i]).last);
@@ -119,7 +121,7 @@ void main() {
       ..welcome()
       ..login('guest');
     await t.pumpWidget(
-      ChangeNotifierProvider.value(value: s, child: const SesVer()),
+      ChangeNotifierProvider.value(value: s, child: const Talksy()),
     );
     await t.pump(const Duration(seconds: 2));
     await t.pumpAndSettle();
@@ -153,7 +155,7 @@ void main() {
       ..welcome()
       ..login('guest');
     await t.pumpWidget(
-      ChangeNotifierProvider.value(value: s, child: const SesVer()),
+      ChangeNotifierProvider.value(value: s, child: const Talksy()),
     );
     await t.pump(const Duration(seconds: 2));
     await t.pumpAndSettle();
@@ -180,7 +182,7 @@ void main() {
       ..login('guest')
       ..change('scale', 1.3);
     await t.pumpWidget(
-      ChangeNotifierProvider.value(value: s, child: const SesVer()),
+      ChangeNotifierProvider.value(value: s, child: const Talksy()),
     );
     await t.pump(const Duration(seconds: 2));
     await t.pumpAndSettle();
@@ -217,7 +219,7 @@ void main() {
       addTearDown(t.view.resetDevicePixelRatio);
       final s = Store(box);
       await t.pumpWidget(
-        ChangeNotifierProvider.value(value: s, child: const SesVer()),
+        ChangeNotifierProvider.value(value: s, child: const Talksy()),
       );
       await t.pump(const Duration(seconds: 2));
       await t.pumpAndSettle();
@@ -290,7 +292,7 @@ void main() {
       ..welcome()
       ..login('guest');
     await t.pumpWidget(
-      ChangeNotifierProvider.value(value: s, child: const SesVer()),
+      ChangeNotifierProvider.value(value: s, child: const Talksy()),
     );
     await t.pump(const Duration(seconds: 2));
     await t.pumpAndSettle();

@@ -196,7 +196,7 @@ class Home extends StatelessWidget {
         children: [
           const Logo(40),
           const SizedBox(width: 8),
-          title('SesVer', 23, purple),
+          title(appName, 23, purple),
           const Spacer(),
           IconButton.filledTonal(
             tooltip: 'Profil',

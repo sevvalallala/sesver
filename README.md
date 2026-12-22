@@ -1,8 +1,8 @@
-# SesVer
+# Talksy
 
 **Her sesin kendi zamanı var.**
 
-SesVer, Türkçe konuşma pratiği ve günlük iletişim için geliştirilen bir Flutter bitirme projesi prototipidir. Kullanıcı kendi hızında çalışabilir, yakınından destek alabilir veya doğrudan resimli iletişim kartlarını açabilir. Uygulama tıbbi tanı koymaz, tedavi önermez ve konuşma akıcılığını değerlendirmez.
+Talksy, Türkçe konuşma pratiği ve günlük iletişim için geliştirilen bir Flutter bitirme projesi prototipidir. Kullanıcı kendi hızında çalışabilir, yakınından destek alabilir veya doğrudan resimli iletişim kartlarını açabilir. Uygulama tıbbi tanı koymaz, tedavi önermez ve konuşma akıcılığını değerlendirmez.
 
 [Karşılama](docs/screenshots/intro.png) · [Ana sayfa](docs/screenshots/home.png) · [Benim Sesim](docs/screenshots/board.png) · [Egzersizler](docs/screenshots/catalog.png) · [İlerlemem](docs/screenshots/stats.png) · [Masaüstü](docs/screenshots/desktop.png)
 
@@ -106,7 +106,7 @@ Flutter 3.32.8 ile statik analiz temiz sonuç verdi ve 13 otomatik test geçti. 
 | Ortam | Gözlem |
 | --- | --- |
 | Android 16, API 36, Pixel 6a emülatörü | Mikrofon izni reddedildiğinde çalışma açık kaldı. Tek seferlik izinle kayıt alındı ve saklandı. Güncellenen APK açıldığında kayıt ve geçmiş korundu. Android ses sisteminde 24 kHz oynatma etkinliği doğrulandı. Kayıt durdurulup onayla silindi. |
-| Android fotoğraf seçici | Test görseli olarak SesVer logosu seçildi. Kart oluşturuldu, tanıma çalışmasında ipucu denendi, kategori değiştirildi. Yeniden açılışta kart Benim Sesim içinde görüntülendi ve onayla silindi. |
+| Android fotoğraf seçici | Test görseli olarak Talksy logosu seçildi. Kart oluşturuldu, tanıma çalışmasında ipucu denendi, kategori değiştirildi. Yeniden açılışta kart Benim Sesim içinde görüntülendi ve onayla silindi. |
 | Android seslendirme ve TalkBack 16 | “Su istiyorum.” kartı yerel Türkçe sesle Android ses motorunu çalıştırdı. TalkBack açıkken ana sayfadan iletişim panosuna geçiş, odak hareketi ve erişilebilirlik ses çıkışı doğrulandı. |
 | Windows ve Chrome | Fiziksel mikrofonla kısa WAV kaydında sıfırdan farklı sinyal ölçüldü. Bu kayıt saklanmadı. Ayrı bir sanal mikrofon testinde kaydın sayfa yenilemesi sonrasında korunduğu görüldü. Chrome yerel Türkçe ses sunmadığında uyarı ve görsel kullanım denendi. |
 | Windows ve Edge | “Su istiyorum.” cümlesinde yerel Microsoft Tolga sesinin başlama ve bitiş olayları doğrulandı. |

@@ -1,6 +1,6 @@
 {
-    "name": "SesVer",
-    "short_name": "SesVer",
+    "name": "Talksy",
+    "short_name": "Talksy",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#513B88",

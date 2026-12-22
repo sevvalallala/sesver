@@ -1,5 +1,5 @@
-name: sesver
-description: SesVer konuşma pratiği ve iletişim desteği
+name: talksy
+description: Talksy konuşma pratiği ve iletişim desteği
 publish_to: none
 version: 1.0.0+1
 environment:

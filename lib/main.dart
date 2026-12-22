@@ -26,13 +26,16 @@ part 'features/dashboard.dart';
 part 'features/board.dart';
 part 'features/practice.dart';
 
+const appName = 'Talksy';
+
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   try {
     await Hive.initFlutter();
+    // Keep the original box key so existing profiles and recordings stay accessible.
     final box = await Hive.openBox('sesver');
     runApp(
-      ChangeNotifierProvider(create: (_) => Store(box), child: const SesVer()),
+      ChangeNotifierProvider(create: (_) => Store(box), child: const Talksy()),
     );
   } catch (_) {
     runApp(
@@ -51,14 +54,14 @@ Future<void> main() async {
   }
 }
 
-class SesVer extends StatelessWidget {
-  const SesVer({super.key});
+class Talksy extends StatelessWidget {
+  const Talksy({super.key});
   @override
   Widget build(BuildContext context) {
     final d = context.watch<Store>().data;
     final reduced = d['motion'] == true;
     return MaterialApp(
-      title: 'SesVer',
+      title: appName,
       debugShowCheckedModeBanner: false,
       scaffoldMessengerKey: messenger,
       locale: const Locale('tr'),
